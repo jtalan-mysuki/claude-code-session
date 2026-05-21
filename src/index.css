@@ -1,0 +1,3 @@
+/* Tailwind v4 — skip preflight to avoid conflicts with MUI's CssBaseline */
+@import "tailwindcss/theme" layer(theme);
+@import "tailwindcss/utilities" layer(utilities);
